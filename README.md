@@ -12,3 +12,4 @@ section 2
 - Practice version control with Git and GitHub.
 - Build a clean, beginner-friendly portfolio website.
 - Apply responsible AI workflows to improve documentation.
+heloo world
